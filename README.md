@@ -16,7 +16,10 @@ Brighton, December. A client brief is found at the foot of the Clock Tower, fort
 | F | Torch out / away |
 | Tab | Evidence and notes |
 | Space | Jump |
+| C | Crouch |
 | N / V | Music / voices on or off |
+
+There's a bicycle by the Clock Tower if you'd rather ride.
 
 ## How it's built
 
